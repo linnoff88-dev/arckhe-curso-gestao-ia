@@ -1,115 +1,115 @@
-# Gestoria — método de Gestão de IA
+# Gestoria â€” mÃ©todo de GestÃ£o de IA
 
-Proposta INEMA: desenvolver a capacidade de uma empresa de operar processos com humanos e agentes de IA, com responsabilidade, evidências e melhoria contínua. A unidade de gestão é **um processo com resultado mensurável**.
+Proposta ARCKHÉ: desenvolver a capacidade de uma empresa de operar processos com humanos e agentes de IA, com responsabilidade, evidÃªncias e melhoria contÃ­nua. A unidade de gestÃ£o Ã© **um processo com resultado mensurÃ¡vel**.
 
-## O que está sendo construído
+## O que estÃ¡ sendo construÃ­do
 
-Três partes do mesmo sistema:
+TrÃªs partes do mesmo sistema:
 
-1. **Método:** linguagem, papéis, artefatos e critérios para construir uma operação híbrida.
-2. **Formação:** curso aplicado em que cada módulo entrega uma parte dessa operação.
-3. **Gestoria:** ferramenta que guarda os artefatos e ajuda o gestor a acompanhar trabalho, decisões e resultados.
+1. **MÃ©todo:** linguagem, papÃ©is, artefatos e critÃ©rios para construir uma operaÃ§Ã£o hÃ­brida.
+2. **FormaÃ§Ã£o:** curso aplicado em que cada mÃ³dulo entrega uma parte dessa operaÃ§Ã£o.
+3. **Gestoria:** ferramenta que guarda os artefatos e ajuda o gestor a acompanhar trabalho, decisÃµes e resultados.
 
-Uma possível oferta futura é a implantação acompanhada: diagnóstico, piloto, validação e passagem para a equipe da empresa. É uma hipótese de produto, ainda sem preço ou promessa comercial.
+Uma possÃ­vel oferta futura Ã© a implantaÃ§Ã£o acompanhada: diagnÃ³stico, piloto, validaÃ§Ã£o e passagem para a equipe da empresa. Ã‰ uma hipÃ³tese de produto, ainda sem preÃ§o ou promessa comercial.
 
-## Princípios
+## PrincÃ­pios
 
-- Começar por um processo, um responsável e um resultado.
+- ComeÃ§ar por um processo, um responsÃ¡vel e um resultado.
 - Documentar como um bom profissional trabalha antes de automatizar.
-- Escolher modelos por evidência em tarefas reais, sem depender de um fornecedor.
-- Dar a cada agente um cargo com limites, ferramentas e critérios de qualidade.
-- Atribuir autonomia por ação e risco; o nível geral do agente é apenas um resumo.
-- Encaminhar exceções com contexto e prazo, sem ciclos infinitos entre agentes.
-- Medir resultado empresarial, qualidade, custo total e dependência humana juntos.
-- Promover versões avaliadas; registrar e reverter alterações.
+- Escolher modelos por evidÃªncia em tarefas reais, sem depender de um fornecedor.
+- Dar a cada agente um cargo com limites, ferramentas e critÃ©rios de qualidade.
+- Atribuir autonomia por aÃ§Ã£o e risco; o nÃ­vel geral do agente Ã© apenas um resumo.
+- Encaminhar exceÃ§Ãµes com contexto e prazo, sem ciclos infinitos entre agentes.
+- Medir resultado empresarial, qualidade, custo total e dependÃªncia humana juntos.
+- Promover versÃµes avaliadas; registrar e reverter alteraÃ§Ãµes.
 
-## Ciclo de implantação
+## Ciclo de implantaÃ§Ã£o
 
-| Etapa | Pergunta de gestão | Evidência para avançar |
+| Etapa | Pergunta de gestÃ£o | EvidÃªncia para avanÃ§ar |
 |---|---|---|
 | Mapear | Qual trabalho vale melhorar? | Fluxo atual, volume, tempo, retrabalho, custo e dono |
-| Desenhar | Qual parte cabe à IA? | Fluxo futuro e divisão explícita de responsabilidades |
-| Preparar | O agente sabe e pode fazer? | Cargo, conhecimento, Skills, ferramentas e permissões |
-| Avaliar | Em quais condições podemos confiar? | Casos de referência, rubrica e resultados por versão |
-| Pilotar | A operação funciona em escala limitada? | Execuções acompanhadas, exceções, custos e feedback |
-| Operar | Quem responde pelo resultado? | Supervisão, alertas, decisões e procedimento de interrupção |
-| Melhorar | Qual mudança produz ganho comprovável? | Experimento LOOP-R validado e decisão de promoção |
+| Desenhar | Qual parte cabe Ã  IA? | Fluxo futuro e divisÃ£o explÃ­cita de responsabilidades |
+| Preparar | O agente sabe e pode fazer? | Cargo, conhecimento, Skills, ferramentas e permissÃµes |
+| Avaliar | Em quais condiÃ§Ãµes podemos confiar? | Casos de referÃªncia, rubrica e resultados por versÃ£o |
+| Pilotar | A operaÃ§Ã£o funciona em escala limitada? | ExecuÃ§Ãµes acompanhadas, exceÃ§Ãµes, custos e feedback |
+| Operar | Quem responde pelo resultado? | SupervisÃ£o, alertas, decisÃµes e procedimento de interrupÃ§Ã£o |
+| Melhorar | Qual mudanÃ§a produz ganho comprovÃ¡vel? | Experimento LOOP-R validado e decisÃ£o de promoÃ§Ã£o |
 
 ## Os cinco contratos
 
-**Contrato do processo.** Objetivo, gatilho, entrada, saída, cliente interno, dono humano, volume, baseline, meta, prazo, risco, exclusões e critério de conclusão.
+**Contrato do processo.** Objetivo, gatilho, entrada, saÃ­da, cliente interno, dono humano, volume, baseline, meta, prazo, risco, exclusÃµes e critÃ©rio de conclusÃ£o.
 
-**Contrato do cargo.** Missão, processo, responsável, modelo/versão, entradas, entregas, critérios de qualidade, ações permitidas e proibidas, ferramentas, Skills, fontes de conhecimento e memória.
+**Contrato do cargo.** MissÃ£o, processo, responsÃ¡vel, modelo/versÃ£o, entradas, entregas, critÃ©rios de qualidade, aÃ§Ãµes permitidas e proibidas, ferramentas, Skills, fontes de conhecimento e memÃ³ria.
 
-**Contrato de execução.** Identificador do caso, versão dos componentes, orçamento, prazo, contexto mínimo, passos realizados, decisões, saída, custo observado e encaminhamento das exceções.
+**Contrato de execuÃ§Ã£o.** Identificador do caso, versÃ£o dos componentes, orÃ§amento, prazo, contexto mÃ­nimo, passos realizados, decisÃµes, saÃ­da, custo observado e encaminhamento das exceÃ§Ãµes.
 
-**Contrato de avaliação.** Conjunto versionado, origem e autorização de uso dos dados, resultado esperado, rubrica, avaliador, limiares por risco e comparação com a versão anterior.
+**Contrato de avaliaÃ§Ã£o.** Conjunto versionado, origem e autorizaÃ§Ã£o de uso dos dados, resultado esperado, rubrica, avaliador, limiares por risco e comparaÃ§Ã£o com a versÃ£o anterior.
 
-**Contrato de mudança.** Problema observado, hipótese, alteração proposta, responsável, teste, evidência, decisão, implantação gradual, monitoramento e reversão.
+**Contrato de mudanÃ§a.** Problema observado, hipÃ³tese, alteraÃ§Ã£o proposta, responsÃ¡vel, teste, evidÃªncia, decisÃ£o, implantaÃ§Ã£o gradual, monitoramento e reversÃ£o.
 
 ## Autonomia: responsabilidade progressiva
 
-| Nível | Papel da IA | Papel humano | Exemplo |
+| NÃ­vel | Papel da IA | Papel humano | Exemplo |
 |---|---|---|---|
-| 0 — Consulta | Responde e explica | Decide e realiza todas as ações | Consultar critérios comerciais |
-| 1 — Recomenda | Analisa e sugere uma ação | Executa a recomendação | Sugerir classificação de um lead |
-| 2 — Prepara | Produz um trabalho pronto para revisão | Aprova antes do efeito externo | Preparar atualização do CRM |
-| 3 — Executa | Realiza ações específicas dentro da política | Acompanha e trata exceções | Atualizar um campo permitido do CRM |
-| 4 — Gerencia | Coordena agentes dentro de um processo aprovado | Responde pelo processo e decisões críticas | Distribuir pesquisa e qualificação |
+| 0 â€” Consulta | Responde e explica | Decide e realiza todas as aÃ§Ãµes | Consultar critÃ©rios comerciais |
+| 1 â€” Recomenda | Analisa e sugere uma aÃ§Ã£o | Executa a recomendaÃ§Ã£o | Sugerir classificaÃ§Ã£o de um lead |
+| 2 â€” Prepara | Produz um trabalho pronto para revisÃ£o | Aprova antes do efeito externo | Preparar atualizaÃ§Ã£o do CRM |
+| 3 â€” Executa | Realiza aÃ§Ãµes especÃ­ficas dentro da polÃ­tica | Acompanha e trata exceÃ§Ãµes | Atualizar um campo permitido do CRM |
+| 4 â€” Gerencia | Coordena agentes dentro de um processo aprovado | Responde pelo processo e decisÃµes crÃ­ticas | Distribuir pesquisa e qualificaÃ§Ã£o |
 
-Nível 4 não autoriza novas ferramentas, descontos ou decisões fora do escopo. Um supervisor recebe políticas e limites de orçamento; não pode ampliar permissões dos subordinados. Aprovações devem estar vinculadas ao conteúdo exato, à versão e a um prazo: mudar a proposta invalida a aprovação anterior.
+NÃ­vel 4 nÃ£o autoriza novas ferramentas, descontos ou decisÃµes fora do escopo. Um supervisor recebe polÃ­ticas e limites de orÃ§amento; nÃ£o pode ampliar permissÃµes dos subordinados. AprovaÃ§Ãµes devem estar vinculadas ao conteÃºdo exato, Ã  versÃ£o e a um prazo: mudar a proposta invalida a aprovaÃ§Ã£o anterior.
 
-Promoção é uma decisão do responsável humano baseada em avaliação representativa, ausência de falhas críticas no conjunto avaliado, capacidade de reversão e piloto acompanhado. “95% de acerto em 100 casos” é um limiar didático para qualificação comercial, não uma garantia de segurança ou um limiar universal. Amostra, representatividade e consequências precisam ser consideradas.
+PromoÃ§Ã£o Ã© uma decisÃ£o do responsÃ¡vel humano baseada em avaliaÃ§Ã£o representativa, ausÃªncia de falhas crÃ­ticas no conjunto avaliado, capacidade de reversÃ£o e piloto acompanhado. â€œ95% de acerto em 100 casosâ€ Ã© um limiar didÃ¡tico para qualificaÃ§Ã£o comercial, nÃ£o uma garantia de seguranÃ§a ou um limiar universal. Amostra, representatividade e consequÃªncias precisam ser consideradas.
 
-## Caso condutor: qualificação comercial
+## Caso condutor: qualificaÃ§Ã£o comercial
 
 **Problema fornecido no briefing:** 300 leads por semana; vendedores pesquisam, consultam CRM, qualificam, escrevem mensagens, fazem contato e acompanham.
 
-**Recorte inicial:** pesquisar e preparar a qualificação. Envio de mensagens, propostas e alterações externas ficam fora do primeiro piloto.
+**Recorte inicial:** pesquisar e preparar a qualificaÃ§Ã£o. Envio de mensagens, propostas e alteraÃ§Ãµes externas ficam fora do primeiro piloto.
 
-**Fluxo proposto:** entrada → validação de dados → pesquisa → consulta ao histórico → classificação pelo ICP → justificativa com evidências → revisão humana → entrega ao vendedor → feedback.
+**Fluxo proposto:** entrada â†’ validaÃ§Ã£o de dados â†’ pesquisa â†’ consulta ao histÃ³rico â†’ classificaÃ§Ã£o pelo ICP â†’ justificativa com evidÃªncias â†’ revisÃ£o humana â†’ entrega ao vendedor â†’ feedback.
 
-**Cargo:** agente de qualificação comercial. Recebe nome, empresa e dados de contato; entrega classificação, justificativa e próxima ação. Pode pesquisar fontes autorizadas e consultar o CRM. Não pode enviar propostas, conceder descontos ou fechar negócio. Meta inicial de avaliação: 95% de classificações corretas, sem erros críticos na amostra. Começa no nível 2.
+**Cargo:** agente de qualificaÃ§Ã£o comercial. Recebe nome, empresa e dados de contato; entrega classificaÃ§Ã£o, justificativa e prÃ³xima aÃ§Ã£o. Pode pesquisar fontes autorizadas e consultar o CRM. NÃ£o pode enviar propostas, conceder descontos ou fechar negÃ³cio. Meta inicial de avaliaÃ§Ã£o: 95% de classificaÃ§Ãµes corretas, sem erros crÃ­ticos na amostra. ComeÃ§a no nÃ­vel 2.
 
-**Equipe futura:** pesquisador → qualificador → registrador CRM → preparador de proposta → follow-up → analista. Só adicionar um cargo separado quando houver responsabilidade, especialização ou fronteira de permissão que justifique a separação. O supervisor coordena, e o gestor humano mantém a responsabilidade.
+**Equipe futura:** pesquisador â†’ qualificador â†’ registrador CRM â†’ preparador de proposta â†’ follow-up â†’ analista. SÃ³ adicionar um cargo separado quando houver responsabilidade, especializaÃ§Ã£o ou fronteira de permissÃ£o que justifique a separaÃ§Ã£o. O supervisor coordena, e o gestor humano mantÃ©m a responsabilidade.
 
-**Exceções:** dado insuficiente ou conflitante → revisão do supervisor; solicitação fora da política → gestor; conteúdo crítico → especialista humano definido pela empresa. Toda exceção carrega o caso, motivo, evidências, tentativas, ação pendente e prazo.
+**ExceÃ§Ãµes:** dado insuficiente ou conflitante â†’ revisÃ£o do supervisor; solicitaÃ§Ã£o fora da polÃ­tica â†’ gestor; conteÃºdo crÃ­tico â†’ especialista humano definido pela empresa. Toda exceÃ§Ã£o carrega o caso, motivo, evidÃªncias, tentativas, aÃ§Ã£o pendente e prazo.
 
-## Indicadores que não escondem o trabalho humano
+## Indicadores que nÃ£o escondem o trabalho humano
 
-Sempre mostrar período, população, denominador e origem dos valores. Separar métricas de teste, piloto e produção.
+Sempre mostrar perÃ­odo, populaÃ§Ã£o, denominador e origem dos valores. Separar mÃ©tricas de teste, piloto e produÃ§Ã£o.
 
-| Indicador | Definição |
+| Indicador | DefiniÃ§Ã£o |
 |---|---|
-| Acerto estrito | Casos corretos ÷ casos avaliados; aceitáveis são reportados separadamente |
-| Qualidade aproveitável | (Corretos + aceitáveis) ÷ avaliados, quando essa rubrica fizer sentido |
-| Erros críticos | Contagem e taxa; nunca esconder dentro da média de acerto |
-| Trabalho autônomo | Concluídos sem qualquer intervenção humana ÷ todos os concluídos |
-| Intervenção | Casos concluídos com participação humana ÷ todos os concluídos |
-| Pendências e falhas | Casos abertos, falhos e cancelados, separados dos concluídos |
-| Custo por caso | Custos observados de IA/ferramentas do período ÷ casos concluídos; inclui tentativas e falhas no numerador |
-| Custo total do processo | IA + ferramentas + infraestrutura + revisão humana + manutenção e retrabalho |
-| Tempo de ciclo | Conclusão − entrada; reportar mediana, p95 e tempo de espera |
-| Resultado comercial | Conversão de coortes comparáveis, com janela de atribuição definida |
-| Capacidade liberada | Tempo baseline − tempo humano após adoção; não equivale automaticamente a economia financeira |
+| Acerto estrito | Casos corretos Ã· casos avaliados; aceitÃ¡veis sÃ£o reportados separadamente |
+| Qualidade aproveitÃ¡vel | (Corretos + aceitÃ¡veis) Ã· avaliados, quando essa rubrica fizer sentido |
+| Erros crÃ­ticos | Contagem e taxa; nunca esconder dentro da mÃ©dia de acerto |
+| Trabalho autÃ´nomo | ConcluÃ­dos sem qualquer intervenÃ§Ã£o humana Ã· todos os concluÃ­dos |
+| IntervenÃ§Ã£o | Casos concluÃ­dos com participaÃ§Ã£o humana Ã· todos os concluÃ­dos |
+| PendÃªncias e falhas | Casos abertos, falhos e cancelados, separados dos concluÃ­dos |
+| Custo por caso | Custos observados de IA/ferramentas do perÃ­odo Ã· casos concluÃ­dos; inclui tentativas e falhas no numerador |
+| Custo total do processo | IA + ferramentas + infraestrutura + revisÃ£o humana + manutenÃ§Ã£o e retrabalho |
+| Tempo de ciclo | ConclusÃ£o âˆ’ entrada; reportar mediana, p95 e tempo de espera |
+| Resultado comercial | ConversÃ£o de coortes comparÃ¡veis, com janela de atribuiÃ§Ã£o definida |
+| Capacidade liberada | Tempo baseline âˆ’ tempo humano apÃ³s adoÃ§Ã£o; nÃ£o equivale automaticamente a economia financeira |
 
-Para planejamento: benefício potencial = horas liberadas × custo/hora. Resultado líquido estimado = benefício potencial − custos adicionais. ROI estimado = resultado líquido ÷ custos adicionais. Com custo adicional zero, ROI percentual é indefinido. O benefício só vira economia realizada se a empresa reduzir gasto ou realocar capacidade com resultado verificável. Separar investimento inicial do custo recorrente.
+Para planejamento: benefÃ­cio potencial = horas liberadas Ã— custo/hora. Resultado lÃ­quido estimado = benefÃ­cio potencial âˆ’ custos adicionais. ROI estimado = resultado lÃ­quido Ã· custos adicionais. Com custo adicional zero, ROI percentual Ã© indefinido. O benefÃ­cio sÃ³ vira economia realizada se a empresa reduzir gasto ou realocar capacidade com resultado verificÃ¡vel. Separar investimento inicial do custo recorrente.
 
 ## LOOP-R
 
-Neste projeto, LOOP-R é o nome do ciclo fornecido no briefing, sem atribuir significado não confirmado às letras:
+Neste projeto, LOOP-R Ã© o nome do ciclo fornecido no briefing, sem atribuir significado nÃ£o confirmado Ã s letras:
 
-**Executar → observar → medir → identificar problema → propor melhoria → testar → validar → promover.**
+**Executar â†’ observar â†’ medir â†’ identificar problema â†’ propor melhoria â†’ testar â†’ validar â†’ promover.**
 
-Feedback operacional abre uma proposta. Não altera automaticamente o agente em produção. Cada proposta aponta uma versão candidata, dados de teste separados do treinamento, evidência comparativa e um responsável. A validação autoriza promoção gradual; piora relevante ou falha crítica aciona pausa e reversão. Conhecimento, instruções, modelo, Skills e permissões são versionados como partes do pacote operacional.
+Feedback operacional abre uma proposta. NÃ£o altera automaticamente o agente em produÃ§Ã£o. Cada proposta aponta uma versÃ£o candidata, dados de teste separados do treinamento, evidÃªncia comparativa e um responsÃ¡vel. A validaÃ§Ã£o autoriza promoÃ§Ã£o gradual; piora relevante ou falha crÃ­tica aciona pausa e reversÃ£o. Conhecimento, instruÃ§Ãµes, modelo, Skills e permissÃµes sÃ£o versionados como partes do pacote operacional.
 
-## Rituais de gestão
+## Rituais de gestÃ£o
 
-- **Diário:** pendências, erros críticos, prazo, orçamento e operações interrompidas.
-- **Semanal:** amostragem de qualidade, causas de exceção, gargalos e propostas LOOP-R.
-- **Por mudança:** avaliação, revisão de permissões, aprovação, implantação e monitoramento.
-- **Mensal:** resultado empresarial, custo total, capacidade liberada e priorização do próximo processo.
+- **DiÃ¡rio:** pendÃªncias, erros crÃ­ticos, prazo, orÃ§amento e operaÃ§Ãµes interrompidas.
+- **Semanal:** amostragem de qualidade, causas de exceÃ§Ã£o, gargalos e propostas LOOP-R.
+- **Por mudanÃ§a:** avaliaÃ§Ã£o, revisÃ£o de permissÃµes, aprovaÃ§Ã£o, implantaÃ§Ã£o e monitoramento.
+- **Mensal:** resultado empresarial, custo total, capacidade liberada e priorizaÃ§Ã£o do prÃ³ximo processo.
 
 ## Fronteiras da proposta
 
-Gestoria começa como ferramenta de desenho e gestão. Um runtime com execução real, conectores e controles de acesso será outra etapa, detalhada no plano do produto. Regras implementadas no navegador servem ao laboratório; controles de produção precisam ser aplicados no servidor e nos próprios conectores.
+Gestoria comeÃ§a como ferramenta de desenho e gestÃ£o. Um runtime com execuÃ§Ã£o real, conectores e controles de acesso serÃ¡ outra etapa, detalhada no plano do produto. Regras implementadas no navegador servem ao laboratÃ³rio; controles de produÃ§Ã£o precisam ser aplicados no servidor e nos prÃ³prios conectores.

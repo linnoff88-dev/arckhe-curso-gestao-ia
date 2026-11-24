@@ -1,39 +1,39 @@
-# Configuração proposta para produzir o curso
+# ConfiguraÃ§Ã£o proposta para produzir o curso
 
-Esta é uma recomendação operacional, não uma medição de custo ou garantia de qualidade. Não modifica a configuração global do Codex nem dispara geração automaticamente.
+Esta Ã© uma recomendaÃ§Ã£o operacional, nÃ£o uma mediÃ§Ã£o de custo ou garantia de qualidade. NÃ£o modifica a configuraÃ§Ã£o global do Codex nem dispara geraÃ§Ã£o automaticamente.
 
-| Trabalho | Modelo sugerido nesta sessão | Esforço |
+| Trabalho | Modelo sugerido nesta sessÃ£o | EsforÃ§o |
 |---|---|---|
-| Redação dos módulos e exemplos a partir do plano aprovado | GPT-5.6 Sol | Médio |
-| Formatação, navegação e ajustes repetitivos em template definido | GPT-5.6 Luna | Baixo |
-| Revisão pedagógica, coerência do método, avaliações e projeto final | GPT-6 Astra | Alto |
+| RedaÃ§Ã£o dos mÃ³dulos e exemplos a partir do plano aprovado | GPT-5.6 Sol | MÃ©dio |
+| FormataÃ§Ã£o, navegaÃ§Ã£o e ajustes repetitivos em template definido | GPT-5.6 Luna | Baixo |
+| RevisÃ£o pedagÃ³gica, coerÃªncia do mÃ©todo, avaliaÃ§Ãµes e projeto final | GPT-6 Astra | Alto |
 
-O coordenador fornece a cada redator apenas o método, o plano do módulo, os artefatos anteriores necessários e o padrão editorial. Evitar reproduzir todo o histórico técnico da ferramenta no contexto de cada módulo.
+O coordenador fornece a cada redator apenas o mÃ©todo, o plano do mÃ³dulo, os artefatos anteriores necessÃ¡rios e o padrÃ£o editorial. Evitar reproduzir todo o histÃ³rico tÃ©cnico da ferramenta no contexto de cada mÃ³dulo.
 
 ## Primeiro lote
 
-Produzir primeiro o módulo 1 completo e revisá-lo antes de escalar. Isso permite comparar tempo, profundidade, retrabalho e qualidade, ajustando modelo e esforço com evidências. Não aumentar o esforço em todas as tarefas por causa de uma falha localizada.
+Produzir primeiro o mÃ³dulo 1 completo e revisÃ¡-lo antes de escalar. Isso permite comparar tempo, profundidade, retrabalho e qualidade, ajustando modelo e esforÃ§o com evidÃªncias. NÃ£o aumentar o esforÃ§o em todas as tarefas por causa de uma falha localizada.
 
-## Contrato de cada módulo
+## Contrato de cada mÃ³dulo
 
-1. Explicar a decisão de gestão que o aluno será capaz de tomar.
-2. Desenvolver os conceitos em português claro, sem pressupor programação.
-3. Aplicar os conceitos ao caso comercial condutor, identificando exemplos fictícios.
-4. Mostrar um exemplo de execução adequada e um erro comum com consequências.
-5. Propor um exercício aplicável a outro processo da empresa.
-6. Entregar template preenchível e resposta comentada do exercício de demonstração.
-7. Explicitar os critérios de aceite e a ligação com o módulo seguinte.
-8. Diferenciar funcionalidades disponíveis no laboratório das integrações futuras.
+1. Explicar a decisÃ£o de gestÃ£o que o aluno serÃ¡ capaz de tomar.
+2. Desenvolver os conceitos em portuguÃªs claro, sem pressupor programaÃ§Ã£o.
+3. Aplicar os conceitos ao caso comercial condutor, identificando exemplos fictÃ­cios.
+4. Mostrar um exemplo de execuÃ§Ã£o adequada e um erro comum com consequÃªncias.
+5. Propor um exercÃ­cio aplicÃ¡vel a outro processo da empresa.
+6. Entregar template preenchÃ­vel e resposta comentada do exercÃ­cio de demonstraÃ§Ã£o.
+7. Explicitar os critÃ©rios de aceite e a ligaÃ§Ã£o com o mÃ³dulo seguinte.
+8. Diferenciar funcionalidades disponÃ­veis no laboratÃ³rio das integraÃ§Ãµes futuras.
 
-## Revisão antes de aceitar
+## RevisÃ£o antes de aceitar
 
-- O módulo desenvolve os objetivos do plano, em vez de apenas repetir os tópicos?
-- O aluno tem informação suficiente para completar o exercício?
+- O mÃ³dulo desenvolve os objetivos do plano, em vez de apenas repetir os tÃ³picos?
+- O aluno tem informaÃ§Ã£o suficiente para completar o exercÃ­cio?
 - Gabarito e rubrica avaliam o resultado pedido?
-- Métricas e exemplos numéricos têm denominadores e premissas claros?
-- O conteúdo mantém responsabilidade humana, limites e gestão de exceções?
-- As afirmações sobre ferramentas, modelos e integrações foram conferidas em fontes atuais quando necessário?
-- As páginas finais seguem o formato INEMA escolhido para este curso?
-- A entrega do módulo é reaproveitada nas próximas etapas do projeto?
+- MÃ©tricas e exemplos numÃ©ricos tÃªm denominadores e premissas claros?
+- O conteÃºdo mantÃ©m responsabilidade humana, limites e gestÃ£o de exceÃ§Ãµes?
+- As afirmaÃ§Ãµes sobre ferramentas, modelos e integraÃ§Ãµes foram conferidas em fontes atuais quando necessÃ¡rio?
+- As pÃ¡ginas finais seguem o formato ARCKHÉ escolhido para este curso?
+- A entrega do mÃ³dulo Ã© reaproveitada nas prÃ³ximas etapas do projeto?
 
-Formato visual e páginas HTML serão definidos na etapa de autoria. Esta base Markdown não escolhe implicitamente entre as versões de template INEMA disponíveis.
+Formato visual e pÃ¡ginas HTML serÃ£o definidos na etapa de autoria. Esta base Markdown nÃ£o escolhe implicitamente entre as versÃµes de template ARCKHÉ disponÃ­veis.
