@@ -1,6 +1,6 @@
 # GestêÂ£o de IA ê¢â¬â da tarefa êÂ  operaêÂ§êÂ£o empresarial
 
-## Proposta da formaêÂ§êÂ£o ARCKHê
+## Proposta da formaêÂ§êÂ£o ARCKHÉ
 
 Formar gestores capazes de transformar **um processo real** em uma operaêÂ§êÂ£o hêÂ­brida de humanos e agentes, com cargos, contexto, ferramentas, limites, supervisêÂ£o, avaliaêÂ§êÂµes, custo e melhoria contêÂ­nua.
 
@@ -191,7 +191,7 @@ O aluno apresenta um processo real, ou uma simulaêÂ§êÂ£o explicitament
 | Templates de processo, cargo, Skill, avaliaêÂ§êÂ£o e LOOP-R | Entregas do aluno | DisponêÂ­veis em TEMPLATES.md |
 | Ferramenta local | LaboratêÂ³rio de gestêÂ£o | MVP funcional com simulaêÂ§êÂ£o |
 | Aulas completas e roteiros de vêÂ­deo | Ensino | PrêÂ³xima etapa editorial |
-| Apostila e pêÂ¡ginas HTML ARCKHê | Leitura | PrêÂ³xima etapa editorial |
+| Apostila e pêÂ¡ginas HTML ARCKHÉ | Leitura | PrêÂ³xima etapa editorial |
 | Base de 100 casos revisados | AvaliaêÂ§êÂ£o final | A produzir e revisar; nêÂ£o substituir por repetiêÂ§êÂµes de exemplos |
 | Conectores e runtime | Piloto empresarial real | Roadmap têÂ©cnico |
 

@@ -1,6 +1,6 @@
 # Gestoria ê¢â¬â mêÂ©todo de GestêÂ£o de IA
 
-Proposta ARCKHê: desenvolver a capacidade de uma empresa de operar processos com humanos e agentes de IA, com responsabilidade, evidêÂªncias e melhoria contêÂ­nua. A unidade de gestêÂ£o êÂ© **um processo com resultado mensurêÂ¡vel**.
+Proposta ARCKHÉ: desenvolver a capacidade de uma empresa de operar processos com humanos e agentes de IA, com responsabilidade, evidêÂªncias e melhoria contêÂ­nua. A unidade de gestêÂ£o êÂ© **um processo com resultado mensurêÂ¡vel**.
 
 ## O que estêÂ¡ sendo construêÂ­do
 
