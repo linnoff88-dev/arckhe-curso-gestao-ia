@@ -1,208 +1,208 @@
-# GestêÂ£o de IA ê¢â¬â da tarefa êÂ  operaêÂ§êÂ£o empresarial
+# Gestão de IA — da tarefa à operação empresarial
 
-## Proposta da formaêÂ§êÂ£o ARCKHÉ
+## Proposta da formação ARCKHÉ
 
-Formar gestores capazes de transformar **um processo real** em uma operaêÂ§êÂ£o hêÂ­brida de humanos e agentes, com cargos, contexto, ferramentas, limites, supervisêÂ£o, avaliaêÂ§êÂµes, custo e melhoria contêÂ­nua.
+Formar gestores capazes de transformar **um processo real** em uma operação híbrida de humanos e agentes, com cargos, contexto, ferramentas, limites, supervisão, avaliações, custo e melhoria contínua.
 
-PêÂºblico principal: gestores de êÂ¡reas, donos de pequenas e mêÂ©dias empresas, lêÂ­deres de operaêÂ§êÂµes e profissionais que implantarêÂ£o IA nas empresas. A trilha central nêÂ£o exige programaêÂ§êÂ£o; laboratêÂ³rios de integraêÂ§êÂ£o podem ser feitos com um parceiro têÂ©cnico. A formaêÂ§êÂ£o nêÂ£o promete certificaêÂ§êÂ£o profissional regulada nem resultados financeiros garantidos.
+Público principal: gestores de áreas, donos de pequenas e médias empresas, líderes de operações e profissionais que implantarão IA nas empresas. A trilha central não exige programação; laboratórios de integração podem ser feitos com um parceiro técnico. A formação não promete certificação profissional regulada nem resultados financeiros garantidos.
 
-**Formato proposto:** 60 horas em 10 semanas, com 20 horas de aulas orientadas, 30 horas de laboratêÂ³rio e 10 horas de projeto e revisêÂ£o. Cada mêÂ³dulo ocupa 6 horas: 2 de conteêÂºdo, 3 de prêÂ¡tica e 1 de consolidaêÂ§êÂ£o do projeto. A carga êÂ© uma proposta editorial, ajustêÂ¡vel apêÂ³s a primeira turma.
+**Formato proposto:** 60 horas em 10 semanas, com 20 horas de aulas orientadas, 30 horas de laboratório e 10 horas de projeto e revisão. Cada módulo ocupa 6 horas: 2 de conteúdo, 3 de prática e 1 de consolidação do projeto. A carga é uma proposta editorial, ajustável após a primeira turma.
 
-**PrêÂ©-requisitos:** acesso autorizado a um processo e a seu responsêÂ¡vel, conhecimento bêÂ¡sico da operaêÂ§êÂ£o, dados anonimizados ou sintêÂ©ticos para os exercêÂ­cios e disponibilidade para medir o estado atual. Uso de ferramentas pagas nêÂ£o êÂ© requisito para os exercêÂ­cios de gestêÂ£o; um piloto integrado dependerêÂ¡ dos sistemas escolhidos pela empresa.
+**Pré-requisitos:** acesso autorizado a um processo e a seu responsável, conhecimento básico da operação, dados anonimizados ou sintéticos para os exercícios e disponibilidade para medir o estado atual. Uso de ferramentas pagas não é requisito para os exercícios de gestão; um piloto integrado dependerá dos sistemas escolhidos pela empresa.
 
-**Caso condutor:** qualificaêÂ§êÂ£o de 300 leads por semana. Cada aluno aplica os mesmos artefatos ao prêÂ³prio processo. Todos os nêÂºmeros de demonstraêÂ§êÂ£o da ferramenta sêÂ£o fictêÂ­cios.
+**Caso condutor:** qualificação de 300 leads por semana. Cada aluno aplica os mesmos artefatos ao próprio processo. Todos os números de demonstração da ferramenta são fictícios.
 
 ## Resultados de aprendizagem
 
-Ao concluir, o participante deverêÂ¡ conseguir:
+Ao concluir, o participante deverá conseguir:
 
-1. Escolher e mapear um processo com baseline e meta mensurêÂ¡vel.
-2. Escrever cargos digitais e justificar o uso de um ou vêÂ¡rios agentes.
-3. Comparar modelos em uma avaliaêÂ§êÂ£o prêÂ³pria, incluindo custo e restriêÂ§êÂµes.
-4. Organizar conhecimento, Skills, memêÂ³ria e ferramentas com limites claros.
-5. Desenhar autonomia progressiva e decisêÂµes humanas por aêÂ§êÂ£o e risco.
-6. Operar uma fila de exceêÂ§êÂµes e reconstruir o histêÂ³rico de um caso.
-7. Medir qualidade, custo total, tempo e trabalho autêÂ´nomo sem confundir teste com produêÂ§êÂ£o.
-8. Propor, avaliar e promover melhorias com reversêÂ£o planejada.
+1. Escolher e mapear um processo com baseline e meta mensurável.
+2. Escrever cargos digitais e justificar o uso de um ou vários agentes.
+3. Comparar modelos em uma avaliação própria, incluindo custo e restrições.
+4. Organizar conhecimento, Skills, memória e ferramentas com limites claros.
+5. Desenhar autonomia progressiva e decisões humanas por ação e risco.
+6. Operar uma fila de exceções e reconstruir o histórico de um caso.
+7. Medir qualidade, custo total, tempo e trabalho autônomo sem confundir teste com produção.
+8. Propor, avaliar e promover melhorias com reversão planejada.
 
-## MêÂ³dulo 1 ê¢â¬â Mapear o trabalho
+## Módulo 1 — Mapear o trabalho
 
 **Pergunta:** qual processo merece ser o primeiro?
 
-**Aulas:** 1.1 Processo, tarefa, agente e resultado; 1.2 ObservaêÂ§êÂ£o do trabalho de um bom funcionêÂ¡rio; 1.3 Fluxo atual, entradas, decisêÂµes e exceêÂ§êÂµes; 1.4 Baseline, meta e priorizaêÂ§êÂ£o por valor, viabilidade e risco.
+**Aulas:** 1.1 Processo, tarefa, agente e resultado; 1.2 Observação do trabalho de um bom funcionário; 1.3 Fluxo atual, entradas, decisões e exceções; 1.4 Baseline, meta e priorização por valor, viabilidade e risco.
 
-**LaboratêÂ³rio:** entrevistar o dono do processo, acompanhar cinco casos e mapear o caminho normal e dois desvios. Medir volume, minutos por caso, retrabalho e tempo de espera. Cinco casos sêÂ£o exploraêÂ§êÂ£o inicial, nêÂ£o uma amostra de avaliaêÂ§êÂ£o final.
+**Laboratório:** entrevistar o dono do processo, acompanhar cinco casos e mapear o caminho normal e dois desvios. Medir volume, minutos por caso, retrabalho e tempo de espera. Cinco casos são exploração inicial, não uma amostra de avaliação final.
 
 **Entrega:** canvas do processo atual e futuro, com recorte do piloto.
 
-**CritêÂ©rio de aceite:** dono nomeado; entrada e conclusêÂ£o inequêÂ­vocas; indicador com denominador; baseline observado ou marcado como hipêÂ³tese; exclusêÂµes explêÂ­citas.
+**Critério de aceite:** dono nomeado; entrada e conclusão inequívocas; indicador com denominador; baseline observado ou marcado como hipótese; exclusões explícitas.
 
 **Na ferramenta:** cadastrar um processo e sua meta.
 
-## MêÂ³dulo 2 ê¢â¬â Criar cargos digitais
+## Módulo 2 — Criar cargos digitais
 
-**Pergunta:** que trabalho êÂ© responsabilidade de cada agente?
+**Pergunta:** que trabalho é responsabilidade de cada agente?
 
-**Aulas:** 2.1 MissêÂ£o e contrato de entrega; 2.2 Entradas, saêÂ­das e critêÂ©rios de qualidade; 2.3 Pode, nêÂ£o pode e quando pedir ajuda; 2.4 Responsabilidade humana e divisêÂ£o de trabalho.
+**Aulas:** 2.1 Missão e contrato de entrega; 2.2 Entradas, saídas e critérios de qualidade; 2.3 Pode, não pode e quando pedir ajuda; 2.4 Responsabilidade humana e divisão de trabalho.
 
-**LaboratêÂ³rio:** escrever a ficha do qualificador e decompor trêÂªs casos em atividades humanas e digitais.
+**Laboratório:** escrever a ficha do qualificador e decompor três casos em atividades humanas e digitais.
 
-**Entrega:** ficha de cargo, responsêÂ¡vel e matriz de responsabilidades.
+**Entrega:** ficha de cargo, responsável e matriz de responsabilidades.
 
-**CritêÂ©rio de aceite:** missêÂ£o especêÂ­fica; saêÂ­da verificêÂ¡vel; aêÂ§êÂµes proibidas concretas; responsêÂ¡vel por qualidade e exceêÂ§êÂµes.
+**Critério de aceite:** missão específica; saída verificável; ações proibidas concretas; responsável por qualidade e exceções.
 
 **Na ferramenta:** criar agente vinculado ao processo.
 
-## MêÂ³dulo 3 ê¢â¬â Contratar modelos e agentes
+## Módulo 3 — Contratar modelos e agentes
 
-**Pergunta:** qual configuraêÂ§êÂ£o entrega o trabalho exigido?
+**Pergunta:** qual configuração entrega o trabalho exigido?
 
-**Aulas:** 3.1 Modelo, agente, workflow e runtime; 3.2 CritêÂ©rios de seleêÂ§êÂ£o: qualidade, latêÂªncia, custo e requisitos dos dados; 3.3 ComparaêÂ§êÂ£o com o mesmo conjunto de casos; 3.4 EstratêÂ©gias de fallback e dependêÂªncia de fornecedor.
+**Aulas:** 3.1 Modelo, agente, workflow e runtime; 3.2 Critérios de seleção: qualidade, latência, custo e requisitos dos dados; 3.3 Comparação com o mesmo conjunto de casos; 3.4 Estratégias de fallback e dependência de fornecedor.
 
-**LaboratêÂ³rio:** comparar duas configuraêÂ§êÂµes sobre os mesmos 20 casos exploratêÂ³rios; registrar saêÂ­das, erros, custo e tempo. Esses casos nêÂ£o substituem o conjunto final de validaêÂ§êÂ£o.
+**Laboratório:** comparar duas configurações sobre os mesmos 20 casos exploratórios; registrar saídas, erros, custo e tempo. Esses casos não substituem o conjunto final de validação.
 
-**Entrega:** parecer de seleêÂ§êÂ£o com versêÂ£o, limitaêÂ§êÂµes e alternativa.
+**Entrega:** parecer de seleção com versão, limitações e alternativa.
 
-**CritêÂ©rio de aceite:** decisêÂ£o sustentada por casos e restriêÂ§êÂµes do processo, sem ranking genêÂ©rico de modelos. PreêÂ§os e condiêÂ§êÂµes sêÂ£o conferidos nas fontes do fornecedor no momento do laboratêÂ³rio.
+**Critério de aceite:** decisão sustentada por casos e restrições do processo, sem ranking genérico de modelos. Preços e condições são conferidos nas fontes do fornecedor no momento do laboratório.
 
-**Na ferramenta:** registrar modelo e versêÂ£o do agente; custos reais entram no runtime futuro. No MVP, valores de execuêÂ§êÂ£o sêÂ£o simulados.
+**Na ferramenta:** registrar modelo e versão do agente; custos reais entram no runtime futuro. No MVP, valores de execução são simulados.
 
-## MêÂ³dulo 4 ê¢â¬â Treinar com contexto e Skills
+## Módulo 4 — Treinar com contexto e Skills
 
-**Pergunta:** como transformar experiêÂªncia operacional em instruêÂ§êÂµes reutilizêÂ¡veis?
+**Pergunta:** como transformar experiência operacional em instruções reutilizáveis?
 
-**Aulas:** 4.1 Procedimentos, exemplos e rubricas; 4.2 Conhecimento recuperêÂ¡vel e fontes; 4.3 Skills: gatilho, entradas, passos e saêÂ­da; 4.4 MemêÂ³ria de caso, memêÂ³ria operacional e retenêÂ§êÂ£o; 4.5 Qualidade e conflitos nas fontes.
+**Aulas:** 4.1 Procedimentos, exemplos e rubricas; 4.2 Conhecimento recuperável e fontes; 4.3 Skills: gatilho, entradas, passos e saída; 4.4 Memória de caso, memória operacional e retenção; 4.5 Qualidade e conflitos nas fontes.
 
-**LaboratêÂ³rio:** separar ICP, catêÂ¡logo, regras comerciais e exemplos em instruêÂ§êÂµes, base de conhecimento e duas Skills. Criar uma polêÂ­tica de memêÂ³ria com o que guardar, por quanto tempo e quem pode corrigir.
+**Laboratório:** separar ICP, catálogo, regras comerciais e exemplos em instruções, base de conhecimento e duas Skills. Criar uma política de memória com o que guardar, por quanto tempo e quem pode corrigir.
 
-**Entrega:** pacote de contexto versionado, duas Skills e polêÂ­tica de memêÂ³ria.
+**Entrega:** pacote de contexto versionado, duas Skills e política de memória.
 
-**CritêÂ©rio de aceite:** cada documento tem dono e versêÂ£o; Skill tem critêÂ©rios de entrada e saêÂ­da; dados desnecessêÂ¡rios sêÂ£o excluêÂ­dos; teste nêÂ£o êÂ© usado como exemplo de treino.
+**Critério de aceite:** cada documento tem dono e versão; Skill tem critérios de entrada e saída; dados desnecessários são excluídos; teste não é usado como exemplo de treino.
 
-**Na ferramenta:** registrar referêÂªncias de contexto e Skills na ficha. Arquivos e recuperaêÂ§êÂ£o de conhecimento ficam para a fase integrada.
+**Na ferramenta:** registrar referências de contexto e Skills na ficha. Arquivos e recuperação de conhecimento ficam para a fase integrada.
 
-## MêÂ³dulo 5 ê¢â¬â Dar ferramentas e integraêÂ§êÂµes
+## Módulo 5 — Dar ferramentas e integrações
 
 **Pergunta:** como o agente age nos sistemas da empresa?
 
-**Aulas:** 5.1 APIs, conectores e MCP como meios de acesso; 5.2 Leitura versus escrita e escopo mêÂ­nimo; 5.3 Contratos, validaêÂ§êÂ£o, idempotêÂªncia e tentativas; 5.4 Credenciais no servidor, ambiente de teste e evidêÂªncia da aêÂ§êÂ£o.
+**Aulas:** 5.1 APIs, conectores e MCP como meios de acesso; 5.2 Leitura versus escrita e escopo mínimo; 5.3 Contratos, validação, idempotência e tentativas; 5.4 Credenciais no servidor, ambiente de teste e evidência da ação.
 
-**LaboratêÂ³rio:** desenhar uma consulta de CRM e uma atualizaêÂ§êÂ£o aprovada, incluindo campos permitidos, timeout, erro e chave contra duplicaêÂ§êÂ£o. Executar em ambiente de teste apenas quando houver integraêÂ§êÂ£o disponêÂ­vel.
+**Laboratório:** desenhar uma consulta de CRM e uma atualização aprovada, incluindo campos permitidos, timeout, erro e chave contra duplicação. Executar em ambiente de teste apenas quando houver integração disponível.
 
-**Entrega:** contrato de duas ferramentas e plano de integraêÂ§êÂ£o.
+**Entrega:** contrato de duas ferramentas e plano de integração.
 
-**CritêÂ©rio de aceite:** sem segredo em prompt ou navegador; escrita delimitada; repetiêÂ§êÂ£o nêÂ£o duplica aêÂ§êÂµes; falha encaminhada com contexto.
+**Critério de aceite:** sem segredo em prompt ou navegador; escrita delimitada; repetição não duplica ações; falha encaminhada com contexto.
 
-**Na ferramenta:** descrever ferramentas autorizadas. O MVP nêÂ£o conecta CRM, e-mail, ERP, APIs nem MCPs.
+**Na ferramenta:** descrever ferramentas autorizadas. O MVP não conecta CRM, e-mail, ERP, APIs nem MCPs.
 
-## MêÂ³dulo 6 ê¢â¬â Definir autonomia e permissêÂµes
+## Módulo 6 — Definir autonomia e permissões
 
-**Pergunta:** o que pode acontecer sem aprovaêÂ§êÂ£o?
+**Pergunta:** o que pode acontecer sem aprovação?
 
-**Aulas:** 6.1 NêÂ­veis 0 a 4; 6.2 Autonomia por aêÂ§êÂ£o; 6.3 CritêÂ©rios de promoêÂ§êÂ£o e rebaixamento; 6.4 AprovaêÂ§êÂ£o vinculada êÂ  proposta e prazo; 6.5 Pausa e reversêÂ£o.
+**Aulas:** 6.1 Níveis 0 a 4; 6.2 Autonomia por ação; 6.3 Critérios de promoção e rebaixamento; 6.4 Aprovação vinculada à proposta e prazo; 6.5 Pausa e reversão.
 
-**LaboratêÂ³rio:** aplicar nêÂ­veis a cinco aêÂ§êÂµes; construir uma matriz aêÂ§êÂ£o êâ risco êâ aprovaêÂ§êÂ£o êâ responsêÂ¡vel. Simular uma tentativa proibida e uma mudanêÂ§a apêÂ³s aprovaêÂ§êÂ£o.
+**Laboratório:** aplicar níveis a cinco ações; construir uma matriz ação × risco × aprovação × responsável. Simular uma tentativa proibida e uma mudança após aprovação.
 
-**Entrega:** polêÂ­tica de autonomia e checklist de promoêÂ§êÂ£o.
+**Entrega:** política de autonomia e checklist de promoção.
 
-**CritêÂ©rio de aceite:** aêÂ§êÂµes crêÂ­ticas preservam decisêÂ£o humana; polêÂ­tica nêÂ£o depende apenas do prompt; promoêÂ§êÂ£o exige evidêÂªncia e responsêÂ¡vel.
+**Critério de aceite:** ações críticas preservam decisão humana; política não depende apenas do prompt; promoção exige evidência e responsável.
 
-**Na ferramenta:** iniciar em nêÂ­vel baixo, avaliar e registrar promoêÂ§êÂ£o de um nêÂ­vel por vez. As travas locais sêÂ£o didêÂ¡ticas.
+**Na ferramenta:** iniciar em nível baixo, avaliar e registrar promoção de um nível por vez. As travas locais são didáticas.
 
-## MêÂ³dulo 7 ê¢â¬â Criar equipes multiagentes
+## Módulo 7 — Criar equipes multiagentes
 
 **Pergunta:** quando separar responsabilidades melhora o processo?
 
-**Aulas:** 7.1 Quando um workflow ou um êÂºnico agente basta; 7.2 EspecializaêÂ§êÂ£o e contratos de passagem; 7.3 Supervisor, dependêÂªncias e orêÂ§amento; 7.4 CondiêÂ§êÂµes de parada e prevenêÂ§êÂ£o de loops.
+**Aulas:** 7.1 Quando um workflow ou um único agente basta; 7.2 Especialização e contratos de passagem; 7.3 Supervisor, dependências e orçamento; 7.4 Condições de parada e prevenção de loops.
 
-**LaboratêÂ³rio:** representar pesquisador ê¢â â qualificador ê¢â â CRM; definir saêÂ­da de cada etapa, evidêÂªncia compartilhada, limite de tentativas e responsêÂ¡vel final.
+**Laboratório:** representar pesquisador → qualificador → CRM; definir saída de cada etapa, evidência compartilhada, limite de tentativas e responsável final.
 
 **Entrega:** desenho da equipe e contratos entre cargos.
 
-**CritêÂ©rio de aceite:** cada agente tem motivo para existir; supervisor nêÂ£o amplia permissêÂµes; tarefa tem limite de custo, tentativas e prazo.
+**Critério de aceite:** cada agente tem motivo para existir; supervisor não amplia permissões; tarefa tem limite de custo, tentativas e prazo.
 
-**Na ferramenta:** organizar cargos pelo processo. OrquestraêÂ§êÂ£o multiagente real êÂ© parte do roadmap, nêÂ£o do simulador.
+**Na ferramenta:** organizar cargos pelo processo. Orquestração multiagente real é parte do roadmap, não do simulador.
 
-## MêÂ³dulo 8 ê¢â¬â Supervisionar e tratar exceêÂ§êÂµes
+## Módulo 8 — Supervisionar e tratar exceções
 
-**Pergunta:** como o gestor age quando o fluxo normal nêÂ£o basta?
+**Pergunta:** como o gestor age quando o fluxo normal não basta?
 
-**Aulas:** 8.1 Caso normal, duvidoso e crêÂ­tico; 8.2 Fila, prioridade, responsêÂ¡vel e prazo; 8.3 Pacote de evidêÂªncias e decisêÂ£o; 8.4 Incidentes e interrupêÂ§êÂ£o; 8.5 Rotina diêÂ¡ria de supervisêÂ£o.
+**Aulas:** 8.1 Caso normal, duvidoso e crítico; 8.2 Fila, prioridade, responsável e prazo; 8.3 Pacote de evidências e decisão; 8.4 Incidentes e interrupção; 8.5 Rotina diária de supervisão.
 
-**LaboratêÂ³rio:** resolver casos de dado incompleto, pedido fora da polêÂ­tica e risco crêÂ­tico; justificar aprovaêÂ§êÂ£o ou devoluêÂ§êÂ£o. Medir espera e carga de revisêÂ£o.
+**Laboratório:** resolver casos de dado incompleto, pedido fora da política e risco crítico; justificar aprovação ou devolução. Medir espera e carga de revisão.
 
-**Entrega:** matriz de exceêÂ§êÂµes e roteiro de atendimento a incidente.
+**Entrega:** matriz de exceções e roteiro de atendimento a incidente.
 
-**CritêÂ©rio de aceite:** nenhuma exceêÂ§êÂ£o fica sem dono; aprovar, devolver e interromper sêÂ£o distintos; decisêÂ£o deixa justificativa.
+**Critério de aceite:** nenhuma exceção fica sem dono; aprovar, devolver e interromper são distintos; decisão deixa justificativa.
 
-**Na ferramenta:** simular execuêÂ§êÂ£o, revisar a pendêÂªncia e registrar decisêÂ£o humana.
+**Na ferramenta:** simular execução, revisar a pendência e registrar decisão humana.
 
-## MêÂ³dulo 9 ê¢â¬â Evals, KPIs, custos e ROI
+## Módulo 9 — Evals, KPIs, custos e ROI
 
-**Pergunta:** a operaêÂ§êÂ£o entrega valor suficiente para avanêÂ§ar?
+**Pergunta:** a operação entrega valor suficiente para avançar?
 
-**Aulas:** 9.1 Conjunto representativo, gabarito e rubrica; 9.2 Correto, aceitêÂ¡vel, incorreto e crêÂ­tico; 9.3 VersêÂµes, regressêÂµes e separaêÂ§êÂ£o entre treino e teste; 9.4 Acerto, autonomia, intervenêÂ§êÂ£o e tempo; 9.5 Custo total, capacidade liberada e ROI estimado.
+**Aulas:** 9.1 Conjunto representativo, gabarito e rubrica; 9.2 Correto, aceitável, incorreto e crítico; 9.3 Versões, regressões e separação entre treino e teste; 9.4 Acerto, autonomia, intervenção e tempo; 9.5 Custo total, capacidade liberada e ROI estimado.
 
-**LaboratêÂ³rio:** preparar 100 casos de referêÂªncia com diversidade e casos difêÂ­ceis; avaliar a versêÂ£o candidata; calcular custo por caso e capacidade liberada. Justificar tamanho de amostra e limitaêÂ§êÂµes conforme o risco.
+**Laboratório:** preparar 100 casos de referência com diversidade e casos difíceis; avaliar a versão candidata; calcular custo por caso e capacidade liberada. Justificar tamanho de amostra e limitações conforme o risco.
 
-**Entrega:** relatêÂ³rio de avaliaêÂ§êÂ£o e parecer econêÂ´mico, com planilha de cêÂ¡lculo.
+**Entrega:** relatório de avaliação e parecer econômico, com planilha de cálculo.
 
-**CritêÂ©rio de aceite:** denominadores claros; erros crêÂ­ticos separados; custo humano incluêÂ­do; simulaêÂ§êÂ£o nêÂ£o êÂ© apresentada como receita ou economia realizada; parecer registra incertezas.
+**Critério de aceite:** denominadores claros; erros críticos separados; custo humano incluído; simulação não é apresentada como receita ou economia realizada; parecer registra incertezas.
 
-**Na ferramenta:** registrar casos esperados/produzidos, classificaêÂ§êÂ£o humana e indicadores calculados. O parecer nêÂ£o êÂ© gerado por IA no MVP.
+**Na ferramenta:** registrar casos esperados/produzidos, classificação humana e indicadores calculados. O parecer não é gerado por IA no MVP.
 
-## MêÂ³dulo 10 ê¢â¬â LOOP-R e melhoria contêÂ­nua
+## Módulo 10 — LOOP-R e melhoria contínua
 
-**Pergunta:** como melhorar sem perder o controle da operaêÂ§êÂ£o?
+**Pergunta:** como melhorar sem perder o controle da operação?
 
-**Aulas:** 10.1 Executar, observar e medir; 10.2 Causa, hipêÂ³tese e mudanêÂ§a; 10.3 Teste comparativo e validaêÂ§êÂ£o; 10.4 PromoêÂ§êÂ£o gradual e reversêÂ£o; 10.5 GestêÂ£o do portfêÂ³lio de processos.
+**Aulas:** 10.1 Executar, observar e medir; 10.2 Causa, hipótese e mudança; 10.3 Teste comparativo e validação; 10.4 Promoção gradual e reversão; 10.5 Gestão do portfólio de processos.
 
-**LaboratêÂ³rio:** usar uma exceêÂ§êÂ£o para propor melhoria, registrar candidato e evidêÂªncia, comparar com baseline e deliberar. Desenhar monitoramento e reversêÂ£o.
+**Laboratório:** usar uma exceção para propor melhoria, registrar candidato e evidência, comparar com baseline e deliberar. Desenhar monitoramento e reversão.
 
-**Entrega:** dossiêÂª LOOP-R e plano de 30 dias da operaêÂ§êÂ£o.
+**Entrega:** dossiê LOOP-R e plano de 30 dias da operação.
 
-**CritêÂ©rio de aceite:** mudanêÂ§a nêÂ£o êÂ© aplicada por feedback isolado; teste antecede validaêÂ§êÂ£o; humano autoriza promoêÂ§êÂ£o; versêÂ£o anterior permanece identificada.
+**Critério de aceite:** mudança não é aplicada por feedback isolado; teste antecede validação; humano autoriza promoção; versão anterior permanece identificada.
 
-**Na ferramenta:** registrar problema, hipêÂ³tese, evidêÂªncia e evoluêÂ§êÂ£o do experimento; atualizar o agente separadamente e reavaliar a nova versêÂ£o.
+**Na ferramenta:** registrar problema, hipótese, evidência e evolução do experimento; atualizar o agente separadamente e reavaliar a nova versão.
 
-## Projeto final ê¢â¬â uma operaêÂ§êÂ£o hêÂ­brida revisêÂ¡vel
+## Projeto final — uma operação híbrida revisável
 
-O aluno apresenta um processo real, ou uma simulaêÂ§êÂ£o explicitamente identificada quando nêÂ£o houver acesso êÂ  empresa. A apresentaêÂ§êÂ£o inclui:
+O aluno apresenta um processo real, ou uma simulação explicitamente identificada quando não houver acesso à empresa. A apresentação inclui:
 
-- DiagnêÂ³stico, baseline e objetivo empresarial.
+- Diagnóstico, baseline e objetivo empresarial.
 - Fluxos atual e futuro, dono e responsabilidades.
-- Fichas de cargos, contexto, Skills e polêÂ­tica de memêÂ³ria.
+- Fichas de cargos, contexto, Skills e política de memória.
 - Contratos de ferramentas e matriz de autonomia.
-- SupervisêÂ£o, exceêÂ§êÂµes, orêÂ§amento e interrupêÂ§êÂ£o.
-- Conjunto de referêÂªncia, rubrica e relatêÂ³rio por versêÂ£o.
+- Supervisão, exceções, orçamento e interrupção.
+- Conjunto de referência, rubrica e relatório por versão.
 - Indicadores de qualidade, tempo, custo total e capacidade liberada.
-- Um ciclo LOOP-R documentado, plano de promoêÂ§êÂ£o e reversêÂ£o.
-- DemonstraêÂ§êÂ£o de um caso normal, um duvidoso e um crêÂ­tico.
+- Um ciclo LOOP-R documentado, plano de promoção e reversão.
+- Demonstração de um caso normal, um duvidoso e um crítico.
 
-**Rubrica (100 pontos):** processo e resultado 15; cargos e contexto 15; ferramentas e permissêÂµes 15; supervisêÂ£o e exceêÂ§êÂµes 15; avaliaêÂ§êÂµes e mêÂ©tricas 20; LOOP-R e operaêÂ§êÂ£o 15; clareza das evidêÂªncias 5.
+**Rubrica (100 pontos):** processo e resultado 15; cargos e contexto 15; ferramentas e permissões 15; supervisão e exceções 15; avaliações e métricas 20; LOOP-R e operação 15; clareza das evidências 5.
 
-**ConclusêÂ£o proposta:** pelo menos 75 pontos e atendimento a todos os critêÂ©rios obrigatêÂ³rios: dono humano identificado, aêÂ§êÂµes crêÂ­ticas delimitadas, evidêÂªncia de avaliaêÂ§êÂ£o, exceêÂ§êÂµes com destino, dados de demonstraêÂ§êÂ£o identificados e plano de reversêÂ£o. O certificado registra conclusêÂ£o da formaêÂ§êÂ£o; aprovaêÂ§êÂ£o pedagêÂ³gica nêÂ£o autoriza automaticamente produêÂ§êÂ£o na empresa.
+**Conclusão proposta:** pelo menos 75 pontos e atendimento a todos os critérios obrigatórios: dono humano identificado, ações críticas delimitadas, evidência de avaliação, exceções com destino, dados de demonstração identificados e plano de reversão. O certificado registra conclusão da formação; aprovação pedagógica não autoriza automaticamente produção na empresa.
 
 ## Materiais a produzir
 
 | Material | Uso | Estado nesta entrega |
 |---|---|---|
-| Plano pedagêÂ³gico e mêÂ©todo | Orientar autoria e turma | Documentados |
-| Templates de processo, cargo, Skill, avaliaêÂ§êÂ£o e LOOP-R | Entregas do aluno | DisponêÂ­veis em TEMPLATES.md |
-| Ferramenta local | LaboratêÂ³rio de gestêÂ£o | MVP funcional com simulaêÂ§êÂ£o |
-| Aulas completas e roteiros de vêÂ­deo | Ensino | PrêÂ³xima etapa editorial |
-| Apostila e pêÂ¡ginas HTML ARCKHÉ | Leitura | PrêÂ³xima etapa editorial |
-| Base de 100 casos revisados | AvaliaêÂ§êÂ£o final | A produzir e revisar; nêÂ£o substituir por repetiêÂ§êÂµes de exemplos |
-| Conectores e runtime | Piloto empresarial real | Roadmap têÂ©cnico |
+| Plano pedagógico e método | Orientar autoria e turma | Documentados |
+| Templates de processo, cargo, Skill, avaliação e LOOP-R | Entregas do aluno | Disponíveis em TEMPLATES.md |
+| Ferramenta local | Laboratório de gestão | MVP funcional com simulação |
+| Aulas completas e roteiros de vídeo | Ensino | Próxima etapa editorial |
+| Apostila e páginas HTML ARCKHÉ | Leitura | Próxima etapa editorial |
+| Base de 100 casos revisados | Avaliação final | A produzir e revisar; não substituir por repetições de exemplos |
+| Conectores e runtime | Piloto empresarial real | Roadmap técnico |
 
-## Plano de produêÂ§êÂ£o do curso
+## Plano de produção do curso
 
 1. Validar recorte com gestores e selecionar um processo piloto autorizado.
-2. Produzir mêÂ³dulos 1 e 2, templates e cinco casos de descoberta.
-3. Pilotar o laboratêÂ³rio local com uma turma pequena; observar dêÂºvidas e tempo por entrega.
-4. Produzir mêÂ³dulos 3 a 8 a partir das dificuldades observadas e do ambiente de integraêÂ§êÂ£o escolhido.
-5. Curar os 100 casos e revisar a rubrica com alguêÂ©m que domina o processo.
-6. Produzir mêÂ³dulos 9 e 10 e conduzir banca do projeto.
-7. Ajustar carga, exemplos e ferramenta com base nas evidêÂªncias da turma.
+2. Produzir módulos 1 e 2, templates e cinco casos de descoberta.
+3. Pilotar o laboratório local com uma turma pequena; observar dúvidas e tempo por entrega.
+4. Produzir módulos 3 a 8 a partir das dificuldades observadas e do ambiente de integração escolhido.
+5. Curar os 100 casos e revisar a rubrica com alguém que domina o processo.
+6. Produzir módulos 9 e 10 e conduzir banca do projeto.
+7. Ajustar carga, exemplos e ferramenta com base nas evidências da turma.
 
-O currêÂ­culo usa ferramentas como meios. AtualizaêÂ§êÂµes de modelos ou fornecedores devem trocar exemplos e laboratêÂ³rios sem alterar a espinha dorsal do mêÂ©todo.
+O currículo usa ferramentas como meios. Atualizações de modelos ou fornecedores devem trocar exemplos e laboratórios sem alterar a espinha dorsal do método.
