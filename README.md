@@ -8,7 +8,7 @@ Projeto editorial separado da ferramenta [Gestoria](https://github.com/linnoff88
 
 ## Formação Gestão de IA 2027 (19/10/2026)
 
-Este plano virou a **Formação Gestão de IA 2027**: seis cursos de 8 aulas no formato ARCKHÉ AI v7.2, publicados em PT, EN e ES (cada um com `/en/` e `/es/`). Caso condutor: Horizonte Distribuidora, empresa fictícia do [laboratório prof2030-lab](https://linnoff88-dev.github.io/arckhe-curso-gestao-ia/). Projeto final no [Gestoria](https://linnoff88-dev.github.io/arckhe-curso-gestao-ia/). Visão geral: [eventos.https://linnoff88-dev.github.io/arckhe-curso-gestao-ia/gestao-ia](https://linnoff88-dev.github.io/arckhe-curso-gestao-ia/).
+Este plano virou a **Formação Gestão de IA 2027**: seis cursos de 8 aulas no formato ARCKHÉ AI v7.2, publicados em PT, EN e ES (cada um com `/en/` e `/es/`). Caso condutor: Horizonte Distribuidora, empresa fictícia do [laboratório prof2030-lab](https://linnoff88-dev.github.io/arckhe-curso-gestao-ia/). Projeto final no [Gestoria](https://linnoff88-dev.github.io/arckhe-curso-gestao-ia/). Visão geral: [eventos.https://linnoff88-dev.github.io/arckhe-curso-gestao-ia/gestao-ia/](https://linnoff88-dev.github.io/arckhe-curso-gestao-ia/).
 
 | # | Curso | Eixo |
 |---|---|---|
